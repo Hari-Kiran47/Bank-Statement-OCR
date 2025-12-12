@@ -1,0 +1,5 @@
+{
+  "name": "StatementSense",
+  "description": "Intelligent bank statement analyzer powered by Gemini 1.5 Pro. Upload statement images or PDFs to extract transactions, normalize data, and visualize spending habits.",
+  "requestFramePermissions": []
+}
